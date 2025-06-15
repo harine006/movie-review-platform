@@ -1,0 +1,40 @@
+body {
+    background: url('./assets/cini-bg.png') no-repeat center center fixed;
+    background-size: cover; /* This fills the entire screen */
+}
+.welcome-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    width: 600px;          /* Wider, ticket-like */
+    height: 300px;         /* Shorter, rectangular like a ticket */
+
+    background:  linear-gradient(135deg, rgba(31, 0, 94, 0.8), rgba(0, 0, 0, 0.8)), /* Gradient background */
+                url('./assets/cini-bg.png'); /* Background image */
+    color: white;
+    font-family: var(--font-primary);
+
+    border-radius: 16px;   /* Rounded corners like a ticket */
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3); /* Soft shadow for depth */
+
+    /* Center on page */
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+.explore-button{
+    width: 200px;
+    height: 60px;
+    background-color: rgb(34, 0, 128);
+    font-size: medium;
+    color: white;
+    border: none;
+    border-radius: 8px;
+}
+.explore-button:hover {
+    background-color: rgb(50, 0, 180);
+    transform: scale(1.05);
+}

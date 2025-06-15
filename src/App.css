@@ -1,0 +1,13 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;600&family=Tomorrow:wght@300&display=swap');
+
+:root {
+  --font-primary: 'Space Grotesk', sans-serif;
+  --font-secondary: 'Tomorrow', sans-serif;
+
+  /* Colors */
+  --color-primary-hex: #1f005e; /* Same as rgb(31,0,94) approx */
+  --color-primary-rgb: rgb(28, 1, 90); /* Your requested color */
+
+  /* Gradient */
+  --gradient-primary: linear-gradient(135deg, var(--color-primary-rgb), #000000);
+}
