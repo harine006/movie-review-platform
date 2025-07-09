@@ -1,0 +1,139 @@
+/* src/pages/Pricing.css */
+
+.pricing-container {
+  padding: 3rem 1rem;
+ 
+  color: white;
+  font-family: 'Anton', sans-serif;
+  text-align: center;
+  min-height: 100vh;
+}
+
+.pricing-container h2 {
+  font-size: 2.5rem;
+  margin-bottom: 2rem;
+  color: #00e5ff;
+}
+
+.pricing-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+}
+
+.plan-card {
+  background: #121212;
+  border: 1px solid #333;
+  border-radius: 16px;
+  width: 300px;
+  padding: 2rem;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.plan-card:hover {
+  transform: scale(1.03);
+  box-shadow: 0 0 20px rgba(255, 0, 0, 0.3);
+}
+
+.plan-card h3 {
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+  color: #fff;
+}
+
+.plan-price {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 0.2rem;
+  color: #ff0000;
+}
+
+.plan-duration {
+  font-size: 1rem;
+  color: #aaa;
+}
+
+.per-month {
+  font-size: 0.9rem;
+  color: #ddd;
+  margin-bottom: 1.5rem;
+}
+
+.features-list {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 1.5rem;
+}
+
+.features-list li {
+  margin-bottom: 0.5rem;
+  font-size: 0.95rem;
+  color: #ccc;
+}
+
+.buy-btn {
+  background-color: #ff0000;
+  border: none;
+  color: black;
+  font-weight: bold;
+  padding: 0.8rem 1.2rem;
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background 0.3s ease;
+}
+
+.buy-btn:hover {
+  background-color: #d10000;
+}
+h2 {
+  font-size: 2.5rem;
+  background: linear-gradient(to right, #ff0000, #df5252);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.home-back-btn {
+  position: absolute;
+  top: 1rem;
+  left: 1.5rem;
+
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  z-index: 10;
+}
+
+nav {
+  position: absolute;
+  top: 0;
+  right: 0;
+  padding: 1rem 2rem;
+  z-index: 10;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 2rem;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links li {
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #ff0000;
+}

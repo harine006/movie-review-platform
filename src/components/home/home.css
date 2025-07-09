@@ -1,99 +1,156 @@
+/* Import font */
 @import url('https://fonts.googleapis.com/css2?family=Anton&display=swap');
-.home-title{
-    font-size: 4rem;
-    color: #fcfcfc;
-    text-align: center;
-    margin-top: 20px;
-    font-family: var(--font-primary);
-    padding: 20px;
-}
-.search-form {
-  margin-top: 20px;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  gap: 10px;
-}
 
-.search-input {
-  padding: 13px 200px;
-  border-radius: 8px;
-  border: 1px solid #ccc;
-  width: 250px;
-  font-size: 16px;
-}
-
-.search-button {
-  padding: 13px 15px;
-  border-radius: 8px;
-  background-color: rgb(27,1,87);
+/* === General Layout === */
+body {
+  background: url('./assets/movie-bg33.png') no-repeat center center fixed;
+  background-size: cover;
   color: #fff;
-  border: none;
-  cursor: pointer;
+  margin: 0;
+  font-family: sans-serif;
+}
+
+/* === Navigation Bar === */
+nav {
+  position: absolute;
+  top: 0;
+  right: 0;
+  padding: 1rem 2rem;
+  z-index: 10;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 2rem;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links li {
+  font-size: 1rem;
   font-weight: 600;
 }
 
-.search-button:hover {
-  background-color: rgb(59, 0, 155);
-  transform: scale(1.05);
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  transition: color 0.3s ease;
 }
-.home-top{
-    display: flex;
-    flex-direction: column;
-    width: 100%;
-    height: 100px;
-   margin-top: 40px;
+
+.nav-links a:hover {
+  color: #ff0000;
 }
+
+/* === Hero Section === */
 .home-container {
   padding: 2rem;
-  color: #fff;
-
   min-height: 100vh;
 }
 
-.section {
-  margin-top: 2rem;
+.home-top {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 80px;
+  width: 100%;
 }
 
-.grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(80px, 1fr));
-  gap: 2rem;
-  margin-top: 0.5rem;
+.home-title {
+  font-size: 4rem;
+  text-align: center;
+  margin-top: 160px;
+  padding: 10px;
+  font-family: var(--font-primary, 'Anton', sans-serif);
 }
-.box {
-  background-color: #240a5a;
-  width: 160px;       /* Slightly wider for better proportion */
-  height: 240px;      /* Taller for movie posters */
+
+
+.search-form {
   display: flex;
-  align-items: center;
-  justify-content: center;
-  color: white;
+  justify-content: flex-end;
+  margin: 1rem 2rem;
+  gap: 0.5rem;
+}
+
+.search-input {
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  border: 1px solid #ffffff;
   font-size: 1rem;
+  background-color: #ffffff;
+  color: #faf6f6;
+}
+
+.search-button {
+  padding: 0.5rem 1.1rem;
+  background-color: #4c00ff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.search-results {
+  margin-top: 2rem;
+  padding: 0 2rem;
+  color: white;
+}
+
+.popular-top10 {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+
+.popular-card {
+  width: 200px;
   border-radius: 10px;
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
   overflow: hidden;
 }
 
-.box img {
+.popular-card img {
   width: 100%;
-  height: 100%;
+  height: 300px;
   object-fit: cover;
-}
-.box:hover {
-  transform: scale(1.05);
-  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
-}
-.box.popular {
-  font-weight: bold;
-  background: linear-gradient(to right, #87878777, #0000007a);
-  color: #fff;
+  border-radius: 8px;
 }
 
-.box.genre {
-  background-color: #3d0f8f;
-  font-size: 1rem;
+
+/* === App Promotion Section === */
+.app-section {
+  position: fixed;
+  bottom: 20px;
+  left: 20px;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.8rem 1.2rem;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid white;
+  border-radius: 12px;
+  backdrop-filter: blur(4px);
+  z-index: 1000;
 }
+
+.app-image {
+  width: 30px;
+  height: auto;
+  transition: transform 0.3s ease;
+}
+
+.app-image:hover {
+  transform: scale(1.1);
+}
+
+.app-section p {
+  margin: 0;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: white;
+}
+
+/* === Responsive === */
 @media (max-width: 1024px) {
   .home-title {
     font-size: 3rem;
@@ -110,7 +167,6 @@
   }
   .search-form {
     flex-direction: column;
-    align-items: center;
     gap: 0.5rem;
   }
   .search-input {
@@ -118,15 +174,13 @@
     width: 80%;
   }
   .search-button {
-    width: auto;
     padding: 10px 20px;
   }
-  .grid {
+
+  .nav-links {
     gap: 1rem;
-  }
-  .box {
-    width: 100%;      /* Let grid handle width, works better on small screens */
-    height: 200px;    /* Slightly reduce height */
+    flex-wrap: wrap;
+    justify-content: flex-end;
   }
 }
 
@@ -138,51 +192,15 @@
     width: 90%;
     padding: 10px 15px;
   }
-  .box {
-    height: 180px;
-  }
 }
-.popular-top10 {
-  display: flex;
-  overflow-x: auto;
-  gap: 1.5rem;
-  padding: 1rem 0;
-}
-
-.popular-card {
+.shine-text {
   position: relative;
-  min-width: 180px;     /* Adjust width */
-  flex-shrink: 0;
-  border-radius: 10px;
-  overflow: hidden;
+  display: inline-block;
+  background: linear-gradient(to right, #ab0101, #ff2020);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-weight: bold;
+  font-size: 3rem;
+  overflow: hidden; /* Keep shine inside text bounds */
 }
 
-.popular-card img {
-  width: 100%;
-  height: 330px;         /* Adjust for poster size */
-  object-fit: cover;
-  border-radius: 8px;
-}
-
-.popular-rank {
-  position: absolute;
-  top: 50%;
-  left: -20px;              /* Pushes it to the left slightly for overlap */
-  transform: translateY(-50%);
-  font-size: 12rem;         /* Adjust size as needed */
-  color: rgba(255, 255, 255, 0.339);  /* Light opacity for subtle background effect */
-  font-weight: 900;
-  z-index: 1;
-  pointer-events: none;
-  line-height: 1;
-  font-family: 'Anton', sans-serif; /* Use Anton or similar for bold impact */
-}
-
-.popular-card:hover img {
-  transform: scale(1.05);
-  transition: transform 0.3s ease;
-}
-
-.popular-card:hover {
-  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.4);
-}

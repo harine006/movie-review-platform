@@ -1,0 +1,160 @@
+.about-page {
+  font-family: 'Poppins', sans-serif;
+  color: white;
+  background-color: #0a0a0a;
+  padding: 2rem;
+}
+
+.about-hero {
+  text-align: center;
+  padding: 4rem 2rem;
+  background: url('/assets/banner-bg.jpg') no-repeat center/cover;
+  border-radius: 12px;
+  margin-bottom: 2rem;
+}
+.about-hero h1 {
+  font-size: 3.2rem;
+  background: linear-gradient(to right, #be0003, #f92323);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.about-hero p {
+  font-size: 1.3rem;
+  color: #f0f0f0;
+  margin-top: 1rem;
+}
+
+.about-section,
+.about-vision,
+.about-features,
+.about-team,
+.about-testimonials,
+.about-cta {
+  margin: 3rem 0;
+}
+
+.about-vision h2,
+.about-features h2,
+.about-team h2,
+.about-testimonials h2,
+.about-cta h2 {
+  font-size: 2rem;
+  color: #ff0000;
+  margin-bottom: 1rem;
+}
+
+.about-vision p,
+.about-cta p {
+  font-size: 1.1rem;
+  color: #ccc;
+}
+
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem;
+  margin-top: 1rem;
+}
+
+.feature-card {
+  background-color: #1e1e1e;
+  padding: 1.2rem;
+  border-radius: 10px;
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+.feature-card:hover {
+  transform: scale(1.05);
+  background-color: #2c2c2c;
+}
+
+.team-grid {
+  display: flex;
+  gap: 2rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.team-member {
+  text-align: center;
+}
+.team-member img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+.team-member h4 {
+  margin: 0.5rem 0 0.2rem;
+  color: #ff4e50;
+}
+.team-member p {
+  color: #aaa;
+  font-size: 0.9rem;
+}
+
+.testimonials-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  background-color: #161616;
+  padding: 1.5rem;
+  border-radius: 12px;
+}
+.testimonials-grid blockquote {
+  font-style: italic;
+  color: #ccc;
+  border-left: 4px solid #ff0000;
+  padding-left: 1rem;
+}
+.testimonials-grid span {
+  color: #ff0000;
+}
+
+.about-cta {
+  text-align: center;
+  margin-top: 4rem;
+}
+.cta-button {
+  padding: 1rem 2rem;
+  font-size: 1.1rem;
+  background-color: #ff0000;
+  color: #000;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+.cta-button:hover {
+  background-color: #d40000;
+}
+nav {
+  position: absolute;
+  top: 0;
+  right: 0;
+  padding: 1rem 2rem;
+  z-index: 10;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 2rem;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links li {
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #ff0000;
+}
