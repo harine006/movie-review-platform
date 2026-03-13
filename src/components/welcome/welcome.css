@@ -11,7 +11,7 @@ body {
     width: 600px;          /* Wider, ticket-like */
     height: 300px;         /* Shorter, rectangular like a ticket */
 
-    background:  linear-gradient(135deg, rgba(31, 0, 94, 0.8), rgba(0, 0, 0, 0.8)), /* Gradient background */
+    background:  linear-gradient(135deg, rgba(94, 0, 0, 0.8), rgba(0, 0, 0, 0.8)), /* Gradient background */
                 url('./assets/cini-bg.png'); 
     color: white;
     font-family: var(--font-primary);
@@ -26,13 +26,13 @@ body {
 .explore-button{
     width: 200px;
     height: 60px;
-    background-color: rgb(34, 0, 128);
+    background-color: rgb(128, 0, 0);
     font-size: medium;
     color: white;
     border: none;
     border-radius: 8px;
 }
 .explore-button:hover {
-    background-color: rgb(50, 0, 180);
+    background-color: rgb(180, 0, 0);
     transform: scale(1.05);
 }

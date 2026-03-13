@@ -1,4 +1,4 @@
-const API_KEY = 'd99e39c30087b55bf7fe73c477e7012d';  // Use the **API Key (v3)** not the read token
+const API_KEY = process.env.REACT_APP_TMDB_KEY; // Use the **API Key (v3)** not the read token
 
 const BASE_URL = 'https://api.themoviedb.org/3';
 
